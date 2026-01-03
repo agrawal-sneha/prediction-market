@@ -1,0 +1,28 @@
+
+> @se-2/hardhat@0.0.1 deploy
+> ts-node scripts/runHardhatDeployWithPK.ts
+
+WARNING: You are currently using Node.js v25.1.0, which is not supported by Hardhat. This can lead to unexpected behavior. See https://v2.hardhat.org/nodejs-versions
+
+
+Nothing to compile
+No need to generate any newer typings.
+deploying "YourContract" (tx: 0x8ec9ba16869588c2826118a0043f63bc679a4e947f739e8032e911475e77dcb4)...: deployed at 0x5FbDB2315678afecb367f032d93F642f64180aa3 with 532743 gas
+👋 Initial greeting: Building Unstoppable Apps!!!
+deploying "PredictionMarket" (tx: 0x2ccb9c933d49699cf742c822bd821e4a4a7ce6e4a39276c3d322e24ffe086b69)...: deployed at 0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512 with 832093 gas
+An unexpected error occurred:
+
+Error: At least one other deployment script should exist to generate an actual contract.
+    at getContractDataFromDeployments (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/packages/hardhat/scripts/generateTsAbis.ts:80:11)
+    at generateTsAbis (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/packages/hardhat/scripts/generateTsAbis.ts:113:28)
+    at OverriddenTaskDefinition._action (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/packages/hardhat/hardhat.config.ts:150:23)
+    at async Environment._runTaskDefinition (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
+    at async Environment.run (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14)
+    at async main (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/node_modules/hardhat/src/internal/cli/cli.ts:325:7)
+npm error Lifecycle script `deploy` failed with error:
+npm error code 1
+npm error path /Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/packages/hardhat
+npm error workspace @se-2/hardhat@0.0.1
+npm error location /Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/packages/hardhat
+npm error command failed
+npm error command sh -c ts-node scripts/runHardhatDeployWithPK.ts

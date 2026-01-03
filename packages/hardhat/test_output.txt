@@ -1,0 +1,54 @@
+WARNING: You are currently using Node.js v25.1.0, which is not supported by Hardhat. This can lead to unexpected behavior. See https://v2.hardhat.org/nodejs-versions
+
+
+
+
+  PredictionMarket
+    ✔ Should create a market
+    ✔ Should allow buying YES shares
+    1) Should allow resolving and claiming
+
+
+  2 passing (57ms)
+  1 failing
+
+  1) PredictionMarket
+       Should allow resolving and claiming:
+     Error: VM Exception while processing transaction: reverted with reason string 'Not ended yet'
+    at PredictionMarket.resolveMarket (contracts/PredictionMarket.sol:141)
+    at EdrProviderWrapper.request (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/node_modules/hardhat/src/internal/hardhat-network/provider/provider.ts:455:41)
+    at async HardhatEthersSigner.sendTransaction (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/node_modules/@nomicfoundation/hardhat-ethers/src/signers.ts:185:18)
+    at async send (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/node_modules/ethers/src.ts/contract/contract.ts:313:20)
+    at async Proxy.resolveMarket (/Users/mysa/.gemini/antigravity/scratch/prediction-market-dapp/node_modules/ethers/src.ts/contract/contract.ts:352:16)
+    at async Context.<anonymous> (test/PredictionMarket.test.js:40:9)
+  
+
+
+
+·············································································································
+|  [32m[1mSolidity and Network Configuration[22m[39m                                                                       │
+························|·················|···············|·················|································
+|  [36mSolidity: 0.8.20[39m     ·  [36mOptim: true[39m    ·  [36mRuns: 200[39m    ·  [36mviaIR: false[39m   ·     [36mBlock: 30,000,000 gas[39m     │
+························|·················|···············|·················|································
+|  [32m[1mMethods[22m[39m                                                                                                  │
+························|·················|···············|·················|················|···············
+|  [32m[1mContracts / Methods[22m[39m  ·  [1mMin[22m            ·  [1mMax[22m          ·  [1mAvg[22m            ·  [1m# calls[22m       ·  [1musd (avg)[22m   │
+························|·················|···············|·················|················|···············
+|  [1mPredictionMarket[22m     ·                                                                                   │
+························|·················|···············|·················|················|···············
+|      buyShares        ·              [90m-[39m  ·            [90m-[39m  ·         64,279  ·             2  ·           [32m[90m-[39m[32m[39m  │
+························|·················|···············|·················|················|···············
+|      createMarket     ·              [90m-[39m  ·            [90m-[39m  ·        183,397  ·             3  ·           [32m[90m-[39m[32m[39m  │
+························|·················|···············|·················|················|···············
+|  [32m[1mDeployments[22m[39m                            ·                                 ·  [1m% of limit[22m    ·              │
+························|·················|···············|·················|················|···············
+|  [1mPredictionMarket[22m     ·              [90m-[39m  ·            [90m-[39m  ·        832,093  ·         2.8 %  ·           [32m[90m-[39m[32m[39m  │
+························|·················|···············|·················|················|···············
+|  [32m[1mKey[22m[39m                                                                                                      │
+·············································································································
+|  [35m[1m◯[22m[39m  Execution gas for this method does not include intrinsic gas overhead                                 │
+·············································································································
+|  [35m[1m△[22m[39m  Cost was non-zero but below the precision setting for the currency display (see options)              │
+·············································································································
+|  [35mToolchain:[39m  hardhat                                                                                      │
+·············································································································
